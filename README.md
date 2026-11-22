@@ -53,8 +53,8 @@ Set admin credentials before opening the **Admin** page:
 2. Add a username and a strong, unique password:
 
    ```toml
-   SMISHGUARD_ADMIN_USERNAME = "admin-username"
-   SMISHGUARD_ADMIN_PASSWORD = "admin-password"
+   SMISHGUARD_ADMIN_USERNAME = "your-username"
+   SMISHGUARD_ADMIN_PASSWORD = "your-strong-password"
    ```
 
 Sign in from the **Admin** section at the bottom of the sidebar. The admin page lets you search and
