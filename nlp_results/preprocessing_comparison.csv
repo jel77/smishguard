@@ -1,0 +1,37 @@
+Features,Preprocessing,Model,Vocabulary,Recall,Precision,F1,p vs B
+Words only (TF-IDF),A. Lowercase only (no app cleaning),Logistic Regression,9214,0.976,0.955,0.965,
+Words only (TF-IDF),A. Lowercase only (no app cleaning),Decision Tree,9214,0.788,0.921,0.849,
+Words only (TF-IDF),A. Lowercase only (no app cleaning),SVM,9214,0.99,0.948,0.969,
+Words only (TF-IDF),B. App cleaning (URL/NUM/descramble) - deployed,Logistic Regression,7236,0.975,0.959,0.967,
+Words only (TF-IDF),B. App cleaning (URL/NUM/descramble) - deployed,Decision Tree,7236,0.91,0.898,0.904,
+Words only (TF-IDF),B. App cleaning (URL/NUM/descramble) - deployed,SVM,7236,0.991,0.954,0.972,
+Words only (TF-IDF),C. B + stop-word removal,Logistic Regression,7125,0.975,0.968,0.971,0.0192
+Words only (TF-IDF),C. B + stop-word removal,Decision Tree,7125,0.909,0.896,0.902,0.8412
+Words only (TF-IDF),C. B + stop-word removal,SVM,7125,0.99,0.961,0.976,0.0356
+Words only (TF-IDF),D. B + stemming,Logistic Regression,6247,0.974,0.959,0.966,0.5424
+Words only (TF-IDF),D. B + stemming,Decision Tree,6247,0.925,0.889,0.906,0.8935
+Words only (TF-IDF),D. B + stemming,SVM,6247,0.991,0.952,0.971,0.3663
+Words only (TF-IDF),E. B + lemmatization,Logistic Regression,7148,0.974,0.959,0.966,0.6636
+Words only (TF-IDF),E. B + lemmatization,Decision Tree,7148,0.905,0.896,0.9,0.2831
+Words only (TF-IDF),E. B + lemmatization,SVM,7148,0.992,0.954,0.972,0.4545
+Words only (TF-IDF),F. B + stop words + stemming,Logistic Regression,6184,0.972,0.963,0.967,0.9227
+Words only (TF-IDF),F. B + stop words + stemming,Decision Tree,6184,0.931,0.883,0.906,0.6081
+Words only (TF-IDF),F. B + stop words + stemming,SVM,6184,0.989,0.956,0.972,0.6646
+Words + hand-made,A. Lowercase only (no app cleaning),Logistic Regression,9214,0.994,0.97,0.982,
+Words + hand-made,A. Lowercase only (no app cleaning),Decision Tree,9214,0.979,0.963,0.971,
+Words + hand-made,A. Lowercase only (no app cleaning),SVM,9214,0.954,0.995,0.973,
+Words + hand-made,B. App cleaning (URL/NUM/descramble) - deployed,Logistic Regression,7236,0.995,0.975,0.985,
+Words + hand-made,B. App cleaning (URL/NUM/descramble) - deployed,Decision Tree,7236,0.979,0.975,0.977,
+Words + hand-made,B. App cleaning (URL/NUM/descramble) - deployed,SVM,7236,0.959,0.995,0.976,
+Words + hand-made,C. B + stop-word removal,Logistic Regression,7125,0.995,0.979,0.987,0.0801
+Words + hand-made,C. B + stop-word removal,Decision Tree,7125,0.98,0.973,0.976,0.6305
+Words + hand-made,C. B + stop-word removal,SVM,7125,0.959,0.996,0.977,0.8642
+Words + hand-made,D. B + stemming,Logistic Regression,6247,0.995,0.977,0.986,0.2891
+Words + hand-made,D. B + stemming,Decision Tree,6247,0.98,0.973,0.977,0.8991
+Words + hand-made,D. B + stemming,SVM,6247,0.958,0.995,0.976,0.4731
+Words + hand-made,E. B + lemmatization,Logistic Regression,7148,0.995,0.975,0.985,0.4531
+Words + hand-made,E. B + lemmatization,Decision Tree,7148,0.979,0.975,0.977,0.6358
+Words + hand-made,E. B + lemmatization,SVM,7148,0.959,0.995,0.976,0.5811
+Words + hand-made,F. B + stop words + stemming,Logistic Regression,6184,0.994,0.979,0.987,0.2005
+Words + hand-made,F. B + stop words + stemming,Decision Tree,6184,0.98,0.974,0.977,0.6353
+Words + hand-made,F. B + stop words + stemming,SVM,6184,0.958,0.996,0.976,0.4101

@@ -1,0 +1,10 @@
+Source,Model,n,Recall,F1,FN,FP
+asea_sms_scam_detection_raw_dataset.csv,Logistic Regression,492,0.996,0.994,2,4
+asea_sms_scam_detection_raw_dataset.csv,Decision Tree,492,0.985,0.987,7,5
+asea_sms_scam_detection_raw_dataset.csv,SVM,492,0.981,0.989,9,1
+sms_taglish.csv,Logistic Regression,40,0.952,0.93,1,2
+sms_taglish.csv,Decision Tree,40,0.857,0.766,3,8
+sms_taglish.csv,SVM,40,0.905,0.95,2,0
+tagalog-sms.xlsx,Logistic Regression,277,1.0,0.985,0,1
+tagalog-sms.xlsx,Decision Tree,277,1.0,0.985,0,1
+tagalog-sms.xlsx,SVM,277,1.0,1.0,0,0
