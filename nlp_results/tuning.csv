@@ -1,0 +1,13 @@
+Model,Setting,Recall,F1,App setting
+Logistic Regression,C=0.1,0.995 ± 0.004,0.970 ± 0.007,
+Logistic Regression,C=1,0.995 ± 0.005,0.982 ± 0.006,yes
+Logistic Regression,C=10,0.989 ± 0.007,0.987 ± 0.004,
+Logistic Regression,C=100,0.985 ± 0.005,0.987 ± 0.005,
+SVM,C=0.01,0.976 ± 0.009,0.981 ± 0.004,
+SVM,C=0.1,0.969 ± 0.008,0.981 ± 0.004,
+SVM,C=1,0.958 ± 0.009,0.975 ± 0.005,yes
+SVM,C=10,0.947 ± 0.008,0.969 ± 0.003,
+Decision Tree,max_depth=4,0.985 ± 0.007,0.979 ± 0.005,
+Decision Tree,max_depth=8,0.977 ± 0.004,0.978 ± 0.004,yes
+Decision Tree,max_depth=16,0.970 ± 0.007,0.973 ± 0.005,
+Decision Tree,max_depth=None,0.959 ± 0.005,0.967 ± 0.007,

@@ -1,0 +1,11 @@
+Message,Expected,Challenge,Logistic Regression,Decision Tree,SVM,LR verdict,LR correct,Models correct
+"Nanalo ka ng P5,000 sa GCash Raffle! I-claim mo na ngayon: bit.ly/gcash-prize",Smishing,Taglish prize scam with short link,1.0,0.979,0.998,Smishing,True,3
+Ur BDO acct is l0cked. Pls i-verify ngaun para di ma-deactivate: bdo-secure.top,Smishing,abbreviations + scrambled spelling,0.985,0.943,0.934,Smishing,True,3
+"Kumita ng 5k araw-araw sa Sl0ts! Libreng 100 bonus, sali na: bet88.vip",Smishing,gambling slang + scrambled spelling,1.0,0.979,1.0,Smishing,True,3
+"Hello po, ito po ang Maya. May problema po sa account nyo, reply YES para ma-fix.",Smishing,"polite scam, no link",0.71,0.945,0.642,Smishing,True,3
+Your parcel is on hold. Pay the P35 fee here so it can be delivered: jnt-ph.delivery-fee.click,Smishing,"delivery scam, English",0.841,0.935,0.542,Smishing,True,3
+"Ma, nasa GCash na yung P500 pambayad sa kuryente. Pa-check na lang po.",Legit,family message with money words,0.277,0.979,0.099,Legit,True,2
+"BPI: Your OTP is <NUM>. Huwag itong ibigay kahit kanino, kahit sa BPI staff.",Legit,"real OTP notice, Taglish",0.13,0.0,0.011,Legit,True,3
+"Pre libre kita mamaya, nanalo ako sa pustahan kagabi haha",Legit,"slang: 'libre', 'nanalo' in a friendly message",0.596,0.945,0.293,Smishing,False,1
+"Claim mo na yung package mo sa lobby, kanina pa dumating",Legit,'claim' used innocently,0.17,0.018,0.077,Legit,True,3
+"Reminder: Your Globe bill of P1,299 is due on Dec 10. Pay via GlobeOne app.",Legit,real bill reminder,0.056,0.201,0.005,Legit,True,3

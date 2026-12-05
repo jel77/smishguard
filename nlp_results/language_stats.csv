@@ -1,0 +1,3 @@
+Class,Messages,Avg characters,Avg words,% with link,% with scrambled spelling,% with abbreviation,% ALL-CAPS word (4+ letters),% Taglish,% Filipino,% English,% Other/unclear
+Legit,1461,155.4,27.5,26.8,0.0,32.1,42.6,27.3,11.0,60.0,1.7
+Smishing,2582,125.2,21.2,50.9,4.6,4.5,35.0,16.2,30.5,51.0,2.4

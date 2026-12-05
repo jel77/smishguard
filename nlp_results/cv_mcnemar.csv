@@ -1,0 +1,7 @@
+Model A,Model B,Accuracy A,Accuracy B,Median p-value,Significant repeats,Verdict (p < 0.05)
+Logistic Regression,Decision Tree,0.981,0.971,0.0007,5 of 5,Significant: Logistic Regression is better
+Logistic Regression,SVM,0.981,0.971,0.0049,5 of 5,Significant: Logistic Regression is better
+Logistic Regression,Random guess (baseline),0.981,0.491,0.0,5 of 5,Significant: Logistic Regression is better
+Decision Tree,SVM,0.971,0.971,0.7651,0 of 5,Not significant
+Decision Tree,Random guess (baseline),0.971,0.491,0.0,5 of 5,Significant: Decision Tree is better
+SVM,Random guess (baseline),0.971,0.491,0.0,5 of 5,Significant: SVM is better
